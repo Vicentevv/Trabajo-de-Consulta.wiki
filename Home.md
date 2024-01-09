@@ -1,7 +1,7 @@
 # TRABAJO DE CONSULTA
 ## Programación Reactiva
 ***
-## Manifiesto Reactivo:
+### Manifiesto Reactivo:
 
 El Manifiesto Reactivo fue presentado por primera vez en la Reactive Summit de 2013. 
 
