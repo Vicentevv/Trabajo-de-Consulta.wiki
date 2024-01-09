@@ -6,10 +6,10 @@ El Manifiesto Reactivo fue presentado por primera vez en la Reactive Summit de 2
 
 A continuación, se presentan los principios fundamentales del Manifiesto Reactivo:
 
-## Responsivo:## Los sistemas deben responder de manera rápida a las solicitudes, proporcionando una experiencia de usuario consistente incluso en situaciones de carga elevada o condiciones adversas.
+**Responsivo:** Los sistemas deben responder de manera rápida a las solicitudes, proporcionando una experiencia de usuario consistente incluso en situaciones de carga elevada o condiciones adversas.
 
-Resiliente: Los sistemas deben ser capaces de recuperarse de fallos y errores de manera adecuada, sin comprometer la integridad del sistema.
+**Resiliente:** Los sistemas deben ser capaces de recuperarse de fallos y errores de manera adecuada, sin comprometer la integridad del sistema.
 
-Elasticidad: Los sistemas deben ser capaces de adaptarse a la carga de trabajo, escalando automáticamente hacia arriba o hacia abajo según sea necesario.
+**Elasticidad:** Los sistemas deben ser capaces de adaptarse a la carga de trabajo, escalando automáticamente hacia arriba o hacia abajo según sea necesario.
 
-Orientado a Mensajes: La comunicación entre componentes del sistema debe realizarse mediante mensajes asincrónicos para garantizar la flexibilidad y la escalabilidad.
+**Orientado a Mensajes:** La comunicación entre componentes del sistema debe realizarse mediante mensajes asincrónicos para garantizar la flexibilidad y la escalabilidad.
