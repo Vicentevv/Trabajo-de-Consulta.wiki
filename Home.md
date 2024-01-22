@@ -32,3 +32,28 @@ En términos simples, el patrón Observer consta de dos roles principales:
 **Observer (Observador):** Es el objeto que está interesado en los cambios de estado del objeto observable. Se registra como observador del objeto observable y recibe notificaciones cuando hay cambios.
 
 En el contexto de la programación reactiva, el patrón Observer se utiliza para construir flujos de datos reactivos. El objeto observable emite eventos o actualizaciones, y los observadores reaccionan a estos eventos.
+***
+### Ventajas y Desventajas:
+La programación reactiva tiene ventajas como la capacidad de manejar flujos de datos asincrónicos, pero también tiene desventajas como la complejidad en la gestión de estados.
+
+##Ventajas:
+
+#Manejo Asíncrono: 
+Facilita la gestión de operaciones asíncronas y eventos en tiempo real.
+
+#Escalabilidad: 
+Permite construir sistemas escalables y eficientes en el manejo de eventos.
+
+#Resiliencia: 
+Mejora la resiliencia al proporcionar mecanismos para manejar errores de manera efectiva.
+
+##Desventajas:
+
+#Complejidad: 
+Puede introducir complejidad en la lógica de aplicación debido al manejo reactivo de eventos.
+
+#Curva de Aprendizaje: 
+Requiere que los desarrolladores se familiaricen con nuevos conceptos y paradigmas.
+
+#Depuración: 
+La depuración de flujos reactivos puede ser más desafiante que en enfoques tradicionales.
