@@ -1,23 +1,7 @@
 # TRABAJO DE CONSULTA
 ## Programación Reactiva
 ***
-La programación reactiva es un paradigma de programación que se centra en el flujo de datos y la propagación de cambios. Se basa en el principio de que los flujos de datos son eventos y se pueden observar y responder a ellos de manera reactiva.
-**EJEMPLO:**
-``` javascript
-// Importar la biblioteca RxJS
-const { fromEvent } = require('rxjs');
-const { map } = require('rxjs/operators');
-
-// Crear un observable a partir de un evento de clic
-const button = document.getElementById('myButton');
-const clickObservable = fromEvent(button, 'click');
-
-// Aplicar una transformación al flujo de datos
-const subscription = clickObservable
-  .pipe(map(event => event.target))
-  .subscribe(target => console.log('Elemento clickeado:', target));
-
-```
+La programación reactiva es un paradigma de programación que aborda el manejo de flujos de datos y eventos de manera eficiente, centrándose en la propagación de cambios y la reactividad ante estos cambios. Se basa en el principio fundamental de que los flujos de datos son eventos, y se pueden observar y responder a ellos de manera reactiva, es decir, en tiempo real.
 ***
 ### Manifiesto Reactivo:
 
@@ -49,39 +33,6 @@ En términos simples, el patrón Observer consta de dos roles principales:
 
 En el contexto de la programación reactiva, el patrón Observer se utiliza para construir flujos de datos reactivos. El objeto observable emite eventos o actualizaciones, y los observadores reaccionan a estos eventos.
 
-**EJEMPLO:**
-``` javascript
-class Subject {
-  constructor() {
-    this.observers = [];
-  }
-
-  addObserver(observer) {
-    this.observers.push(observer);
-  }
-
-  notifyObservers(data) {
-    this.observers.forEach(observer => observer.update(data));
-  }
-}
-
-class Observer {
-  update(data) {
-    console.log('Observador actualizado con:', data);
-  }
-}
-
-// Uso del patrón Observer
-const subject = new Subject();
-const observerA = new Observer();
-const observerB = new Observer();
-
-subject.addObserver(observerA);
-subject.addObserver(observerB);
-
-subject.notifyObservers('Nuevo dato');
-
-```
 ***
 ## Ventajas y Desventajas:
 La programación reactiva tiene ventajas como la capacidad de manejar flujos de datos asincrónicos, pero también tiene desventajas como la complejidad en la gestión de estados.
@@ -209,7 +160,78 @@ export default App;
 ```
 ***
 ### Operadores:
+En la programación reactiva, los operadores son funciones clave que se aplican a flujos de datos reactivos (observables) para realizar diversas manipulaciones. Estos operadores son esenciales para trabajar de manera efectiva con datos en tiempo real. Aquí se presentan algunos de los operadores más comunes en la programación reactiva:
 
+# Operadores de Transformación:
+
+**1. 'map':**
+Transforma cada elemento de un flujo de datos aplicando una función.
+
+``` javascript
+observable.pipe(map(value => value * 2));
+```
+
+**2. 'pluck':**
+Extrae un valor específico de cada elemento de un flujo de datos basándose en una clave.
+``` javascript
+observable.pipe(pluck('nombre'));
+```
+
+**3. 'mergeMap' (o 'flatMap'):**
+Aplica una función a cada elemento del flujo y emite los resultados en un único flujo combinado.
+``` javascript
+observable.pipe(mergeMap(value => getDatosAsincronicos(value)));
+```
+
+## Operadores de Filtrado:
+
+**4. 'filter':**
+Filtra los elementos de un flujo basándose en una condición.
+``` javascript
+observable.pipe(filter(value => value > 5));
+```
+
+**5. 'distinct':**
+Emite solo valores únicos, ignorando repeticiones consecutivas.
+
+``` javascript
+observable.pipe(distinct());
+```
+
+## Operadores de Combinación:
+
+**6. 'combineLatest':**
+Combina los últimos valores emitidos por varios flujos en un único objeto.
+
+``` javascript
+combineLatest(observable1, observable2, (value1, value2) => value1 + value2);
+
+```
+
+**7. 'merge':**
+Combina varios flujos en uno único, emitiendo valores de cualquiera de ellos.
+
+``` javascript
+merge(observable1, observable2);
+```
+
+## Operadores de Tiempo:
+
+**8. 'debounceTime':**
+Emite un valor solo después de un período de inactividad.
+
+``` javascript
+observable.pipe(debounceTime(1000));
+```
+
+**9. 'throttleTime':**
+Ignora los valores emitidos durante un período de tiempo específico.
+
+''' javascript
+observable.pipe(throttleTime(1000));
+```
+Estos operadores proporcionan herramientas poderosas para manipular y trabajar con flujos de datos reactivos, permitiendo la construcción de aplicaciones eficientes y reactivas. La elección de un operador dependerá de los requisitos específicos de la aplicación y del tipo de manipulación que se desee realizar en los datos reactivos.
+***
 Los operadores en programación reactiva son funciones que transforman, filtran o combinan flujos de datos reactivos.
 
 #### Ejemplo de uso de operadores en RxJS:
@@ -258,5 +280,10 @@ const filteredObservable = numbersObservable.pipe(filter(number => number % 2 ==
 
 // Suscribir el observador al observable filtrado
 filteredObservable.subscribe(numbersObserver);
-
 ```
+
+
+
+
+
+
