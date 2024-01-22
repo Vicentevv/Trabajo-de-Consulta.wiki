@@ -227,7 +227,7 @@ observable.pipe(debounceTime(1000));
 **9. 'throttleTime':**
 Ignora los valores emitidos durante un período de tiempo específico.
 
-''' javascript
+``` javascript
 observable.pipe(throttleTime(1000));
 ```
 
