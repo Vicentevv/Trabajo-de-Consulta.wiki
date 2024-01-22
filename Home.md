@@ -36,7 +36,7 @@ En el contexto de la programación reactiva, el patrón Observer se utiliza para
 ### Ventajas y Desventajas:
 La programación reactiva tiene ventajas como la capacidad de manejar flujos de datos asincrónicos, pero también tiene desventajas como la complejidad en la gestión de estados.
 
-## Ventajas:
+##Ventajas:
 
 **Manejo Asíncrono:** 
 Facilita la gestión de operaciones asíncronas y eventos en tiempo real.
