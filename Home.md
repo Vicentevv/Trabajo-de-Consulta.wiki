@@ -57,6 +57,7 @@ Requiere que los desarrolladores se familiaricen con nuevos conceptos y paradigm
 
 **Depuración:**
 La depuración de flujos reactivos puede ser más desafiante que en enfoques tradicionales.
+***
 ### Frameworks Reactivos:
 
 Los frameworks reactivos son herramientas y bibliotecas que proporcionan soporte para la programación reactiva, lo que facilita la creación de aplicaciones reactivas.
@@ -84,7 +85,8 @@ Los frameworks reactivos son herramientas y bibliotecas que proporcionan soporte
     }
   });
 </script>
-
+```
+***
 ### Operadores:
 
 Los operadores en programación reactiva son funciones que transforman, filtran o combinan flujos de datos reactivos.
