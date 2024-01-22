@@ -3,7 +3,7 @@
 ***
 La programación reactiva es un paradigma de programación que se centra en el flujo de datos y la propagación de cambios. Se basa en el principio de que los flujos de datos son eventos y se pueden observar y responder a ellos de manera reactiva.
 **EJEMPLO:**
-```
+``` javascript
 // Importar la biblioteca RxJS
 const { fromEvent } = require('rxjs');
 const { map } = require('rxjs/operators');
@@ -48,8 +48,9 @@ En términos simples, el patrón Observer consta de dos roles principales:
 **Observer (Observador):** Es el objeto que está interesado en los cambios de estado del objeto observable. Se registra como observador del objeto observable y recibe notificaciones cuando hay cambios.
 
 En el contexto de la programación reactiva, el patrón Observer se utiliza para construir flujos de datos reactivos. El objeto observable emite eventos o actualizaciones, y los observadores reaccionan a estos eventos.
+
 **EJEMPLO:**
-```
+``` javascript
 class Subject {
   constructor() {
     this.observers = [];
@@ -107,7 +108,8 @@ Requiere que los desarrolladores se familiaricen con nuevos conceptos y paradigm
 **Depuración:**
 La depuración de flujos reactivos puede ser más desafiante que en enfoques tradicionales.
 **EJEMPLOS:**
-```
+
+```javascript
 // Función que simula una operación asíncrona
 function simulateAsyncOperation() {
   return new Promise(resolve => {
