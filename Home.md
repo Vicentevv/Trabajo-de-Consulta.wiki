@@ -162,6 +162,51 @@ Los frameworks reactivos son herramientas y bibliotecas que proporcionan soporte
   });
 </script>
 ```
+#### Ejemplos básico del uso de angular
+``` html
+<!-- HTML using Angular -->
+<div ng-app="myApp" ng-controller="myController">
+  <p>{{ message }}</p>
+  <button ng-click="changeMessage()">Change Message</button>
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.0/angular.min.js"></script>
+<script>
+  angular.module('myApp', [])
+    .controller('myController', function($scope) {
+      $scope.message = 'Hello from Angular!';
+
+      $scope.changeMessage = function() {
+        $scope.message = 'New message from Angular!';
+      };
+    });
+</script>
+
+```
+
+#### Ejemplo básico del uso de reactivo: 
+
+``` jsx
+// JavaScript using React
+import React, { useState } from 'react';
+
+const App = () => {
+  const [message, setMessage] = useState('Hello from React!');
+
+  const changeMessage = () => {
+    setMessage('New message from React!');
+  };
+
+  return (
+    <div>
+      <p>{message}</p>
+      <button onClick={changeMessage}>Change Message</button>
+    </div>
+  );
+};
+
+export default App;
+```
 ***
 ### Operadores:
 
