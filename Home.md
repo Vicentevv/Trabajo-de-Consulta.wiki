@@ -55,5 +55,56 @@ Puede introducir complejidad en la lógica de aplicación debido al manejo react
 **Curva de Aprendizaje:** 
 Requiere que los desarrolladores se familiaricen con nuevos conceptos y paradigmas.
 
-**Depuración: **
+**Depuración:**
 La depuración de flujos reactivos puede ser más desafiante que en enfoques tradicionales.
+### Frameworks Reactivos:
+
+Los frameworks reactivos son herramientas y bibliotecas que proporcionan soporte para la programación reactiva, lo que facilita la creación de aplicaciones reactivas.
+
+#### Ejemplo de uso de Vue.js, un framework reactivo en JavaScript:
+
+```html
+<!-- HTML usando Vue.js -->
+<div id="app">
+  <p>{{ message }}</p>
+  <button @click="changeMessage">Cambiar Mensaje</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/vue@2"></script>
+<script>
+  new Vue({
+    el: '#app',
+    data: {
+      message: 'Hola, soy reactivo!'
+    },
+    methods: {
+      changeMessage() {
+        this.message = '¡Nuevo mensaje reactivo!';
+      }
+    }
+  });
+</script>
+
+### Operadores:
+
+Los operadores en programación reactiva son funciones que transforman, filtran o combinan flujos de datos reactivos.
+
+#### Ejemplo de uso de operadores en RxJS:
+
+```javascript
+const { of } = require('rxjs');
+const { map, filter } = require('rxjs/operators');
+
+// Crear un observable de números
+const numbersObservable = of(1, 2, 3, 4, 5);
+
+// Aplicar operadores para transformar y filtrar
+const transformedObservable = numbersObservable
+  .pipe(
+    map(num => num * 2),     // Duplicar cada número
+    filter(num => num > 5)   // Filtrar números mayores que 5
+  );
+
+// Suscribirse para recibir los resultados
+transformedObservable.subscribe(result => console.log('Resultado:', result));
+```
