@@ -230,6 +230,7 @@ Ignora los valores emitidos durante un período de tiempo específico.
 ''' javascript
 observable.pipe(throttleTime(1000));
 ```
+
 Estos operadores proporcionan herramientas poderosas para manipular y trabajar con flujos de datos reactivos, permitiendo la construcción de aplicaciones eficientes y reactivas. La elección de un operador dependerá de los requisitos específicos de la aplicación y del tipo de manipulación que se desee realizar en los datos reactivos.
 
 Los operadores en programación reactiva son funciones que transforman, filtran o combinan flujos de datos reactivos.
