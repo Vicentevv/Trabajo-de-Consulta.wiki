@@ -2,6 +2,22 @@
 ## Programación Reactiva
 ***
 La programación reactiva es un paradigma de programación que se centra en el flujo de datos y la propagación de cambios. Se basa en el principio de que los flujos de datos son eventos y se pueden observar y responder a ellos de manera reactiva.
+**EJEMPLO:**
+```
+// Importar la biblioteca RxJS
+const { fromEvent } = require('rxjs');
+const { map } = require('rxjs/operators');
+
+// Crear un observable a partir de un evento de clic
+const button = document.getElementById('myButton');
+const clickObservable = fromEvent(button, 'click');
+
+// Aplicar una transformación al flujo de datos
+const subscription = clickObservable
+  .pipe(map(event => event.target))
+  .subscribe(target => console.log('Elemento clickeado:', target));
+
+```
 ***
 ### Manifiesto Reactivo:
 
@@ -32,6 +48,39 @@ En términos simples, el patrón Observer consta de dos roles principales:
 **Observer (Observador):** Es el objeto que está interesado en los cambios de estado del objeto observable. Se registra como observador del objeto observable y recibe notificaciones cuando hay cambios.
 
 En el contexto de la programación reactiva, el patrón Observer se utiliza para construir flujos de datos reactivos. El objeto observable emite eventos o actualizaciones, y los observadores reaccionan a estos eventos.
+**EJEMPLO:**
+```
+class Subject {
+  constructor() {
+    this.observers = [];
+  }
+
+  addObserver(observer) {
+    this.observers.push(observer);
+  }
+
+  notifyObservers(data) {
+    this.observers.forEach(observer => observer.update(data));
+  }
+}
+
+class Observer {
+  update(data) {
+    console.log('Observador actualizado con:', data);
+  }
+}
+
+// Uso del patrón Observer
+const subject = new Subject();
+const observerA = new Observer();
+const observerB = new Observer();
+
+subject.addObserver(observerA);
+subject.addObserver(observerB);
+
+subject.notifyObservers('Nuevo dato');
+
+```
 ***
 ## Ventajas y Desventajas:
 La programación reactiva tiene ventajas como la capacidad de manejar flujos de datos asincrónicos, pero también tiene desventajas como la complejidad en la gestión de estados.
@@ -57,6 +106,31 @@ Requiere que los desarrolladores se familiaricen con nuevos conceptos y paradigm
 
 **Depuración:**
 La depuración de flujos reactivos puede ser más desafiante que en enfoques tradicionales.
+**EJEMPLOS:**
+```
+// Función que simula una operación asíncrona
+function simulateAsyncOperation() {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve('Operación completada');
+    }, 1000);
+  });
+}
+
+// Función que utiliza async/await para manejar la operación asíncrona
+async function handleAsyncOperation() {
+  try {
+    const result = await simulateAsyncOperation();
+    console.log(result);
+  } catch (error) {
+    console.error('Error en la operación asíncrona:', error);
+  }
+}
+
+// Llamar a la función que maneja la operación asíncrona
+handleAsyncOperation();
+
+```
 ***
 ### Frameworks Reactivos:
 
