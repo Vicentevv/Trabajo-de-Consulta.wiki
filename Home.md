@@ -63,7 +63,6 @@ La depuración de flujos reactivos puede ser más desafiante que en enfoques tra
 // Llamar a la función que maneja la operación asíncrona
 handleAsyncOperation();
 
-```
 ***
 ### Frameworks Reactivos:
 
