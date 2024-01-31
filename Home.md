@@ -1,7 +1,7 @@
 # TRABAJO DE CONSULTA
 ## Programación Reactiva
 ***
-La programación reactiva es un paradigma de programación que aborda el manejo de flujos de datos y eventos de manera eficiente, centrándose en la propagación de cambios y la reactividad ante estos cambios. Se basa en el principio fundamental de que los flujos de datos son eventos, y se pueden observar y responder a ellos de manera reactiva, es decir, en tiempo real.
+La programación reactiva es un paradigma de programación que aborda el manejo de flujos de datos y eventos de manera eficiente, centrándose en la propagación de cambios y la reactividad ante estos cambios. Se basa en el principio fundamental de que los flujos de datos, estos se consideran como  eventos, y se pueden observar y responder a ellos de manera reactiva, es decir, en tiempo real.
 ***
 ### Manifiesto Reactivo:
 
